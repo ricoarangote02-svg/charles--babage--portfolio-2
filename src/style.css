@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  * {
+  font-family: "Poppins", sans-serif;
+}
+}
+
+body {
+  background: #f9fafb;
+  color:black;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background: blue;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+
+
+nav a:hover {
+  color: #3b82f6;
+}
+
+nav {
+  padding: 1x;
+}
+
+nav a {
+  margin: 20px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 80px;
+
+}
+
+.hero-text h1 {
+  font-size: 48px;
+    justify-content: center;
+  align-items: center;
+
+}
+
+.hero-text h3 {
+  margin: 10px 0;
+ 
+}
+
+.hero-text p {
+  margin: 15px 0;
+  color: #6b7280;
+
+}
+
+.hero img {
+  width: 320px;
+  border-radius: 12px;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 20px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.btn-outline {
+  padding: 10px 20px;
+  border: 2px solid #3b82f6;
+  color: #3b82f6;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+.section {
+  padding: 100px 80px;
+  text-align: center;
+}
+
+/* PROJECTS */
+/* Container na nagpapatabi sa mga cards */
+.projects-container {
+  display: flex;
+  flex-wrap: wrap; /* Para bumaba ang card kapag masikip na ang screen */
+  justify-content: center; /* Pantay sa gitna */
+  gap: 20px; /* Patlang sa pagitan ng mga cards */
+  padding: 20px;
+}
+
+/* Hitsura ng bawat Card */
+.project-card {
+  width: 320px; /* Lapad ng bawat card */
+  border: 1px solid #e1e1e1;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease; /* Animation pag ni-hover */
+}
+
+.project-card:hover {
+  transform: translateY(-5px); /* Tatalon nang konti pag tinapatan ng mouse */
+}
+
+.project-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; 
+}
+
+.project-content {
+  padding: 20px;
+}
+
+.project-content h3 {
+  margin: 0 0 10px;
+  color: #007bff; /* Kulay asul gaya ng sa sample mo */
+}
+
+.project-content p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Style ng Button */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* TOOLS */
+#skills {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.skills-wrapper {
+  display: flex;
+  justify-content: space-around; /* Nagbibigay ng pantay na space sa pagitan */
+  flex-wrap: wrap; /* Para mag-stack sa mobile */
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.skills-column {
+  flex: 1; /* Pinapantay ang laki ng tatlong columns */
+  min-width: 250px;
+}
+
+.skills-column h3 {
+  color: #003366; /* Kulay asul gaya ng sa header mo */
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns para sa bawat grid */
+  gap: 20px;
+  justify-items: center; /* Gitna ang icons */
+}
+
+.icon-grid img {
+  width: 60px; /* Sukat ng bawat logo */
+  height: 60px;
+  transition: transform 0.3s ease;
+}
+
+.icon-grid img:hover {
+  transform: scale(1.2); /* Lalaki nang konti pag tinapatan ng mouse */
+}
+}
+
+/* CONTACT */
+form {
+  max-width: 500px;
+  margin: auto;
+  margin-top: 30px;
+}
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+}
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 10px;
+  background: blue;
+  margin-top: 10px;
+}
